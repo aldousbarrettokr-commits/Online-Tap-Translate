@@ -23,3 +23,7 @@ Copy Translation – Easily copy translated results.
 Text-to-Speech – Listen to translated text.
 
 Dark Mode – Enjoy a comfortable interface in low-light environments.
+
+📄 License
+
+This project is intended for educational and development purposes. A license will be added as the project progresses.
