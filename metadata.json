@@ -1,0 +1,6 @@
+{
+  "name": "TapTranslate",
+  "description": "One-tap screen translation utility with floating bubble, on-device ML Kit OCR, full-screen translation, voice & image translation, and offline language packs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

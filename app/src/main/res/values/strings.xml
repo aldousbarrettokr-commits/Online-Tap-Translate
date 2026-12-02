@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TapTranslate</string>
+    <string name="accessibility_service_description">Optional helper that lets TapTranslate read visible text blocks directly on your screen only when you tap the floating translation bubble. TapTranslate never collects or stores screen contents automatically.</string>
+    <string name="notification_channel_name">Floating Translation Bubble</string>
+    <string name="notification_channel_description">Keeps the TapTranslate floating bubble active over other apps.</string>
+    <string name="overlay_notification_title">TapTranslate Bubble Active</string>
+    <string name="overlay_notification_text">Tap the floating bubble anytime to translate screen text.</string>
+    <string name="cd_swap_languages">Swap source and target languages</string>
+    <string name="cd_copy_translation">Copy translated text</string>
+    <string name="cd_speak_translation">Listen to translation</string>
+    <string name="cd_toggle_favorite">Toggle favorite</string>
+    <string name="cd_close_overlay">Close translation popup</string>
+    <string name="cd_floating_bubble">TapTranslate floating button</string>
+</resources>
